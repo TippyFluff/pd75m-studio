@@ -2,4 +2,5 @@
 
 App for the Armoury PD75M keyboard: screen picture and clock, lighting, keys, macros, settings and battery.
 
-Download the newest installer under **Releases**. The app updates itself from here (Settings, Updates).
+The app updates itself from this page: Settings, Updates, or the Update button in its sidebar.
+The installer is stored in `installer/<version>/` in parts, because GitHub refuses files over 100 MB. `latest.json` names the newest version.
