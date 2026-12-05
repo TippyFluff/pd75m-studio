@@ -1,11 +1,11 @@
 {
-  "version": "1.3.4",
-  "notes": "Battery % as its own tray icon.",
-  "size": 114973912,
-  "sha256": "1448908bcb991984b5082a93c8cdbec88c8879d75d14b96945a298d8f89c6ecd",
+  "version": "1.3.5",
+  "notes": "Battery % tray icon, and a warning at 20% and 10%.",
+  "size": 114971216,
+  "sha256": "aa012023456c593a11fcd61e3c8930bca0f8cabd41741dd56659eadaf5b38087",
   "parts": [
-    "installer/1.3.4/PD75M-Studio-Setup-1.3.4.exe.part0",
-    "installer/1.3.4/PD75M-Studio-Setup-1.3.4.exe.part1",
-    "installer/1.3.4/PD75M-Studio-Setup-1.3.4.exe.part2"
+    "installer/1.3.5/PD75M-Studio-Setup-1.3.5.exe.part0",
+    "installer/1.3.5/PD75M-Studio-Setup-1.3.5.exe.part1",
+    "installer/1.3.5/PD75M-Studio-Setup-1.3.5.exe.part2"
   ]
 }
