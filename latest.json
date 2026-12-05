@@ -1,0 +1,11 @@
+{
+  "version": "1.3.1",
+  "notes": "Battery level on the top bar, and one-click updates from Settings.",
+  "size": 115026256,
+  "sha256": "af2c517e741a0e0b544a95d5c9998b5a6de47d08d18318243ef3a26a889a822a",
+  "parts": [
+    "installer/1.3.1/PD75M-Studio-Setup-1.3.1.exe.part0",
+    "installer/1.3.1/PD75M-Studio-Setup-1.3.1.exe.part1",
+    "installer/1.3.1/PD75M-Studio-Setup-1.3.1.exe.part2"
+  ]
+}
