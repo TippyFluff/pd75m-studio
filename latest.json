@@ -1,11 +1,11 @@
 {
-  "version": "1.3.9",
-  "notes": "Battery checks pause while you are away, so the keyboard can sleep.",
-  "size": 115013816,
-  "sha256": "14780ce64b3b702368aeb4a6d1d7793a549f423c38e7763613eb56d270cb604d",
+  "version": "1.4.0",
+  "notes": "Battery checks only run while you are typing.",
+  "size": 115040592,
+  "sha256": "379177e54a613cf27bed7fcbdfa8c64826f74f77ca16525b5278709a971f74f8",
   "parts": [
-    "installer/1.3.9/PD75M-Studio-Setup-1.3.9.exe.part0",
-    "installer/1.3.9/PD75M-Studio-Setup-1.3.9.exe.part1",
-    "installer/1.3.9/PD75M-Studio-Setup-1.3.9.exe.part2"
+    "installer/1.4.0/PD75M-Studio-Setup-1.4.0.exe.part0",
+    "installer/1.4.0/PD75M-Studio-Setup-1.4.0.exe.part1",
+    "installer/1.4.0/PD75M-Studio-Setup-1.4.0.exe.part2"
   ]
 }
