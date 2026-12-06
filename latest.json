@@ -1,11 +1,11 @@
 {
-  "version": "1.4.0",
-  "notes": "Battery checks only run while you are typing.",
-  "size": 115040592,
-  "sha256": "379177e54a613cf27bed7fcbdfa8c64826f74f77ca16525b5278709a971f74f8",
+  "version": "1.4.1",
+  "notes": "Choose how often the battery status refreshes (Settings).",
+  "size": 115040656,
+  "sha256": "63b6e18fd04166565cef3cfcd7b9684b6bed40395c204997ad42711d159a5871",
   "parts": [
-    "installer/1.4.0/PD75M-Studio-Setup-1.4.0.exe.part0",
-    "installer/1.4.0/PD75M-Studio-Setup-1.4.0.exe.part1",
-    "installer/1.4.0/PD75M-Studio-Setup-1.4.0.exe.part2"
+    "installer/1.4.1/PD75M-Studio-Setup-1.4.1.exe.part0",
+    "installer/1.4.1/PD75M-Studio-Setup-1.4.1.exe.part1",
+    "installer/1.4.1/PD75M-Studio-Setup-1.4.1.exe.part2"
   ]
 }
