@@ -1,0 +1,11 @@
+{
+  "version": "1.4.2",
+  "notes": "New toggle: check the battery when the keyboard wakes up.",
+  "size": 115067840,
+  "sha256": "84e4c3f1bcd4507aaf09ff9b37cfd01f10ac21afd246b6d04a0546dc988632a2",
+  "parts": [
+    "installer/1.4.2/PD75M-Studio-Setup-1.4.2.exe.part0",
+    "installer/1.4.2/PD75M-Studio-Setup-1.4.2.exe.part1",
+    "installer/1.4.2/PD75M-Studio-Setup-1.4.2.exe.part2"
+  ]
+}
