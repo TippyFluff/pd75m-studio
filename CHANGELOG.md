@@ -1,0 +1,72 @@
+# PD75M Studio changelog
+
+Every version, newest first. The installers for the newest three are in `installer/`; older installers are removed.
+
+## 1.4.2 (2026-12-07)
+- New toggle in Settings: **Check when the keyboard wakes up** (on by default). The battery status updates as soon as you type again after a break, or after the PC wakes from sleep.
+
+## 1.4.1 (2026-12-06)
+- New setting: **Battery status refresh** every 30 sec, 1 min (default), 5 min, 15 min or 30 min. Applies right away.
+
+## 1.4.0 (2026-12-06)
+- Battery checks only run while you're typing. After 1 minute without a key press they stop, even if you use the mouse.
+
+## 1.3.9 (2026-12-06)
+- Battery checks pause after 1 minute with no keyboard or mouse use, so a sleeping keyboard is left alone.
+- If the keyboard doesn't answer, the app waits 5 minutes before asking again.
+
+## 1.3.8 (2026-12-05)
+- New ring-style battery tray icon: the ring fills with the battery level.
+
+## 1.3.7 (2026-12-05)
+- Battery tray icon colours: green 70-100%, orange 21-69%, red 0-20%.
+
+## 1.3.6 (2026-12-05)
+- Bigger, green battery tray icon that fills the whole tray slot.
+
+## 1.3.5 (2026-12-05)
+- Windows notification when the keyboard battery falls to 20%, and again at 10%. They reset after charging.
+
+## 1.3.4 (2026-12-05)
+- Battery % as its own tray icon (only over 2.4G).
+
+## 1.3.3 (2026-12-05)
+- Tray icon tooltip and right-click menu show the battery %.
+- Removed the intro line on Home.
+
+## 1.3.2 (2026-12-05)
+- Clearer battery label on the top bar ("Battery NN%"), and simpler battery text under the connection status.
+- First version installed through the app's own one-click update.
+
+## 1.3.1 (2026-12-05)
+- Updates come from this GitHub page (latest.json and the installer in parts).
+
+## 1.3.0 (2026-12-05)
+- Battery % on the top bar over 2.4G, refreshed every minute, red at 20% or below.
+- Check for updates in Settings, and an Update button in the sidebar.
+
+## 1.2.5 (2026-11-29)
+- Removed the "Works" tags on the Home cards.
+
+## 1.2.4 (2026-11-29)
+- Trusting the publisher is built into the installer (no separate download).
+
+## 1.2.3 (2026-11-29)
+- The app and installer are signed as "PD75M Studio".
+
+## 1.2.2 (2026-11-29)
+- The Screen page remembers the last picture you sent (the keyboard can't send it back).
+- "Undo all" became **Discard**, which only drops changes you haven't sent.
+
+## 1.2.1 (2026-11-29)
+- Version number in the download name, window title, top left of the app and Settings > About.
+
+## 1.2.0 (2026-11-29)
+- Keys (including the Fn layer and the built-in Fn chart), macros, and the Screen clock (set by itself when the keyboard connects).
+- Lighting goes to the keyboard live, without a Send step.
+
+## 1.1.0 (2026-11-29)
+- Installer version, and lighting.
+
+## 1.0.0 (2026-11-29)
+- First Windows app: tray icon, start with Windows, screen pictures and settings.
