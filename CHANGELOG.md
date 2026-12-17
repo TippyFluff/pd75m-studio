@@ -4,6 +4,10 @@ Every version, newest first. The installers for the newest three are in `install
 
 This page was started anew on 2026-12-16 with 1.4.3, the first version signed with the new key. The installers for 1.4.0, 1.4.1 and 1.4.2 (old key) were removed, history included. Every earlier version is still listed below.
 
+## 1.4.5 (2026-12-16)
+- **Key response** goes to the keyboard as you move the slider, like lighting, with no Send. Only the response level changes on the keyboard; other settings you haven't sent stay waiting for Send.
+- **Wireless Connection Setups** now has its own box on the Keys page, under the key details, instead of a link inside the Fn list. It's still in How connecting works too.
+
 ## 1.4.4 (2026-12-16)
 - New **Wireless Connection Setups** in How connecting works: pairing steps for Bluetooth (Fn + Q/W/E), the 2.4G receiver (Fn + R) and the USB cable, from the PD75M manual. The Keys page links to it under Connection.
 - The side wheel note now mentions the picture page in the keyboard's screen menu.

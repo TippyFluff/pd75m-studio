@@ -1,11 +1,11 @@
 {
-  "version": "1.4.4",
-  "notes": "Wireless Connection Setups: Bluetooth and 2.4G pairing steps in How connecting works.",
-  "size": 111308000,
-  "sha256": "4ff36c08c7d8a120db98195a73c14fcd69e773a998f58ac44889243140fb647b",
+  "version": "1.4.5",
+  "notes": "Key response changes on the keyboard as you move the slider. Wireless Connection Setups has its own box on the Keys page.",
+  "size": 111253568,
+  "sha256": "ce701474103d1b309361a4c7e1c5523a7602883e1bd71e69e28257abcb029e01",
   "parts": [
-    "installer/1.4.4/PD75M-Studio-Setup-1.4.4.exe.part0",
-    "installer/1.4.4/PD75M-Studio-Setup-1.4.4.exe.part1",
-    "installer/1.4.4/PD75M-Studio-Setup-1.4.4.exe.part2"
+    "installer/1.4.5/PD75M-Studio-Setup-1.4.5.exe.part0",
+    "installer/1.4.5/PD75M-Studio-Setup-1.4.5.exe.part1",
+    "installer/1.4.5/PD75M-Studio-Setup-1.4.5.exe.part2"
   ]
 }
