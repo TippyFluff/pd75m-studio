@@ -1,0 +1,11 @@
+{
+  "version": "1.4.3",
+  "notes": "Battery cycles in Settings. Signed with the new PD75M Studio key.",
+  "size": 111294976,
+  "sha256": "a2b8e1c3f85f070ffd1a7a483f53e7140b675cce8bf11c224a324a843255841d",
+  "parts": [
+    "installer/1.4.3/PD75M-Studio-Setup-1.4.3.exe.part0",
+    "installer/1.4.3/PD75M-Studio-Setup-1.4.3.exe.part1",
+    "installer/1.4.3/PD75M-Studio-Setup-1.4.3.exe.part2"
+  ]
+}
