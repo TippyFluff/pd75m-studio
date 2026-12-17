@@ -4,6 +4,11 @@ Every version, newest first. The installers for the newest three are in `install
 
 This page was started anew on 2026-12-16 with 1.4.3, the first version signed with the new key. The installers for 1.4.0, 1.4.1 and 1.4.2 (old key) were removed, history included. Every earlier version is still listed below.
 
+## 1.4.6 (2026-12-17)
+- **Sleep timer** goes to the keyboard as soon as you pick it, like key response, with no Send. Other settings you haven't sent still wait for Send.
+- **Warning beside the battery options** in Settings: each check talks to the keyboard over the same 2.4 GHz link as your typing, so it can cause a brief lag or a key typing twice; pick 30 min and turn off Check when the keyboard wakes up if you notice that.
+- **Screen page:** a note under the clock switch that setting the clock also switches the little screen to its clock page, so leave the switch off if you keep the picture page on.
+
 ## 1.4.5 (2026-12-16)
 - **Key response** goes to the keyboard as you move the slider, like lighting, with no Send. Only the response level changes on the keyboard; other settings you haven't sent stay waiting for Send.
 - **Wireless Connection Setups** now has its own box on the Keys page, under the key details, instead of a link inside the Fn list. It's still in How connecting works too.

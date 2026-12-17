@@ -1,11 +1,11 @@
 {
-  "version": "1.4.5",
-  "notes": "Key response changes on the keyboard as you move the slider. Wireless Connection Setups has its own box on the Keys page.",
-  "size": 111253568,
-  "sha256": "ce701474103d1b309361a4c7e1c5523a7602883e1bd71e69e28257abcb029e01",
+  "version": "1.4.6",
+  "notes": "Sleep timer applies right away. Battery-check warning in Settings. Clock note on the Screen page.",
+  "size": 111260648,
+  "sha256": "a330a31c05b032c3336767e58b5184bd1a98f9ba09d04cfd83fb7d346fb0b07f",
   "parts": [
-    "installer/1.4.5/PD75M-Studio-Setup-1.4.5.exe.part0",
-    "installer/1.4.5/PD75M-Studio-Setup-1.4.5.exe.part1",
-    "installer/1.4.5/PD75M-Studio-Setup-1.4.5.exe.part2"
+    "installer/1.4.6/PD75M-Studio-Setup-1.4.6.exe.part0",
+    "installer/1.4.6/PD75M-Studio-Setup-1.4.6.exe.part1",
+    "installer/1.4.6/PD75M-Studio-Setup-1.4.6.exe.part2"
   ]
 }
