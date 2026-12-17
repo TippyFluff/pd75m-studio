@@ -4,6 +4,10 @@ Every version, newest first. The installers for the newest three are in `install
 
 This page was started anew on 2026-12-16 with 1.4.3, the first version signed with the new key. The installers for 1.4.0, 1.4.1 and 1.4.2 (old key) were removed, history included. Every earlier version is still listed below.
 
+## 1.4.4 (2026-12-16)
+- New **Wireless Connection Setups** in How connecting works: pairing steps for Bluetooth (Fn + Q/W/E), the 2.4G receiver (Fn + R) and the USB cable, from the PD75M manual. The Keys page links to it under Connection.
+- The side wheel note now mentions the picture page in the keyboard's screen menu.
+
 ## 1.4.3 (2026-12-16)
 - New **Battery cycles** card in Settings: charge cycles (100% of charge added = 1 cycle), times charged, full charges and battery used, with the date counting started and a Reset button. It's an estimate the app counts from the levels it reads over 2.4G (the keyboard doesn't report cycles or charging).
 - Signed with a new key, "PD75M Studio (TippyFluff)" (thumbprint 2488E88D82621D53D6AEF1C75678CDDBE34838F2). 1.4.2 and earlier only accept updates signed with the old key, so they can't update to 1.4.3 by themselves: install 1.4.3 once by hand. It installs over 1.4.2 in the same folder and Installed apps entry, and keeps your settings. Updates from the app work again after that.

@@ -1,11 +1,11 @@
 {
-  "version": "1.4.3",
-  "notes": "Battery cycles in Settings. Signed with the new PD75M Studio key.",
-  "size": 111294976,
-  "sha256": "a2b8e1c3f85f070ffd1a7a483f53e7140b675cce8bf11c224a324a843255841d",
+  "version": "1.4.4",
+  "notes": "Wireless Connection Setups: Bluetooth and 2.4G pairing steps in How connecting works.",
+  "size": 111308000,
+  "sha256": "4ff36c08c7d8a120db98195a73c14fcd69e773a998f58ac44889243140fb647b",
   "parts": [
-    "installer/1.4.3/PD75M-Studio-Setup-1.4.3.exe.part0",
-    "installer/1.4.3/PD75M-Studio-Setup-1.4.3.exe.part1",
-    "installer/1.4.3/PD75M-Studio-Setup-1.4.3.exe.part2"
+    "installer/1.4.4/PD75M-Studio-Setup-1.4.4.exe.part0",
+    "installer/1.4.4/PD75M-Studio-Setup-1.4.4.exe.part1",
+    "installer/1.4.4/PD75M-Studio-Setup-1.4.4.exe.part2"
   ]
 }
