@@ -1,11 +1,11 @@
 {
-  "version": "1.4.6",
-  "notes": "Sleep timer applies right away. Battery-check warning in Settings. Clock note on the Screen page.",
-  "size": 111260648,
-  "sha256": "a330a31c05b032c3336767e58b5184bd1a98f9ba09d04cfd83fb7d346fb0b07f",
+  "version": "1.4.7",
+  "notes": "A change made while the keyboard isn't answering over 2.4G is kept and sent at your next key press, instead of an error.",
+  "size": 111313064,
+  "sha256": "ef1a72d92bb623d7abee7a12da89760eb821b0db3112e235daf8ad2fe1928050",
   "parts": [
-    "installer/1.4.6/PD75M-Studio-Setup-1.4.6.exe.part0",
-    "installer/1.4.6/PD75M-Studio-Setup-1.4.6.exe.part1",
-    "installer/1.4.6/PD75M-Studio-Setup-1.4.6.exe.part2"
+    "installer/1.4.7/PD75M-Studio-Setup-1.4.7.exe.part0",
+    "installer/1.4.7/PD75M-Studio-Setup-1.4.7.exe.part1",
+    "installer/1.4.7/PD75M-Studio-Setup-1.4.7.exe.part2"
   ]
 }

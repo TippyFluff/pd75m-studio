@@ -4,6 +4,9 @@ Every version, newest first. The installers for the newest three are in `install
 
 This page was started anew on 2026-12-16 with 1.4.3, the first version signed with the new key. The installers for 1.4.0, 1.4.1 and 1.4.2 (old key) were removed, history included. Every earlier version is still listed below.
 
+## 1.4.7 (2026-12-17)
+- **No more "The receiver didn't answer" error for live changes over 2.4G.** After a while without typing, the keyboard can stop answering over 2.4G even with its lights on. A sleep, key response or lighting change you make then is now kept, with a note under it, and goes to the keyboard as soon as you press a key.
+
 ## 1.4.6 (2026-12-17)
 - **Sleep timer** goes to the keyboard as soon as you pick it, like key response, with no Send. Other settings you haven't sent still wait for Send.
 - **Warning beside the battery options** in Settings: each check talks to the keyboard over the same 2.4 GHz link as your typing, so it can cause a brief lag or a key typing twice; pick 30 min and turn off Check when the keyboard wakes up if you notice that.
